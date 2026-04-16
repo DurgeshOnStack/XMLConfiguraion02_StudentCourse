@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+        
+  <bean id="c" class="com.nit.sbeans.Course">
+  <constructor-arg value="25"/>
+  <constructor-arg value="Java Developer"/>
+  </bean>
+   <bean id="s" class="com.nit.sbeans.Student">
+  <constructor-arg value="25"/>
+  <constructor-arg value="Raj"/>
+  <constructor-arg ref="c"/>
+  </bean>
+</beans>
